@@ -15,7 +15,8 @@ funny line about a Friday deploy:
 python3 main.py
 ```
 
-It writes the line to `/output/entry.txt` (111 characters, one line).
+It writes the line to `/output/entry.txt` (111 characters, one line,
+no trailing newline), and asserts the 1–140 character gate before writing.
 
 ---
 
